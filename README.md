@@ -5,6 +5,11 @@
 </p>
 
 <p align="center">
+  <!-- Apni photo yahan link karo -->
+  <img src="https://github.com/Trans-Simran/Trans-Simran/blob/main/my-photo.jpg?raw=true" width="200" style="border-radius:50%" alt="Trans-Simran" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Trans--Simran-FF2E88?style=for-the-badge&logo=sparkles&logoColor=white" />
   <img src="https://img.shields.io/badge/Be%20Yourself-7B2FF7?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Open%20To%20Work-00C853?style=for-the-badge" />
