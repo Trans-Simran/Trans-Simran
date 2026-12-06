@@ -6,7 +6,7 @@
 
 <p align="center">
   <!-- Apni photo yahan link karo -->
-  <img src="https://github.com/Trans-Simran/Trans-Simran/blob/main/my-photo.jpg?raw=true" width="200" style="border-radius:50%" alt="Trans-Simran" />
+  <img src="https://github.com/Trans-Simran/Trans-Simran/blob/main/INFO/1796561080229.png?raw=true" width="200" style="border-radius:50%" alt="Trans-Simran" />
 </p>
 
 <p align="center">
